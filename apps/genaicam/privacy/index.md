@@ -1,15 +1,13 @@
 ---
-layout: post
-title: GenAICam - Privacy
-tags:
-- ios
-- app
-- privacy
-- released
-- ai
+layout: page
+title: GenAICam privacy policy
+description: How GenAICam handles photos, descriptions, generated images and sharing on your iPhone.
+permalink: /apps/genaicam/privacy/
+parent_title: GenAICam
+parent_url: /apps/genaicam/
 ---
 
-# Privacy Policy for GenAICam
+<span id="privacy-policy-for-genaicam"></span>
 
 **Effective Date:** 2025-08-21  
 

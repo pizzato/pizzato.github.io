@@ -1,0 +1,48 @@
+---
+layout: page
+title: VoidCreate
+description: An offline Minecraft workshop for painting models, programming items with blocks and creating playable music, recipes and add-ons.
+permalink: /apps/voidcreate/
+app_released: false
+app_icon: /voidcreate/icon.png
+parent_title: Apps
+parent_url: /apps/
+---
+
+Paint a block face by face, give an item a behaviour, or turn a recording into a music disc. VoidCreate is an offline workshop for making things to try in Minecraft. The editor saves your work on your device and runs without an account, ads, analytics or tracking.
+
+**Release status** · In development for iPhone, iPad and Mac.
+
+## Give a creation a behaviour
+
+Snap together colourful Blockly blocks to say what happens when a player uses an item or interacts with a block. Connect an event to a condition and an action, or switch to the text editor to work on the same program. You can also design a crafting recipe that lets a player make your item in their world.
+
+<figure class="app-workshop-shot"><img src="{{ '/assets/img/apps/voidcreate-programming.webp' | relative_url }}" alt="VoidCreate’s Blockly editor on iPad showing Frostbane’s connected event and action blocks" loading="lazy"><figcaption>Programming the Frostbane item in the iPad workshop.</figcaption></figure>
+
+## Build something you can hear
+
+Arrange notes across instrument tracks in the note block studio, then play the song back as you edit. To make a music disc instead, import your own recording, paint its artwork and export it for a jukebox.
+
+## Paint, pack and play
+
+Paint directly onto a 3D model or open its flat texture to edit individual pixels. Export a Bedrock add-on to try in Minecraft, or export Fabric mod source for Java Edition 1.21.1. The Java source needs Java and Gradle on a computer. Minecraft is sold separately.
+
+[Privacy policy]({{ '/apps/voidcreate/privacy/' | relative_url }}) · [Terms of use]({{ '/apps/voidcreate/terms/' | relative_url }})
+
+## Contact support
+
+For help, email Luiz Pizzato at [luiz@pizzato.cc](mailto:luiz@pizzato.cc?subject=VoidCreate%20support). Include your device, your VoidCreate version and what you were doing. If Minecraft showed an error, include the edition and the error message. You can usually describe the problem without sending your pack or recordings.
+
+## Move a workshop to another device
+
+1. Open **Manage pack** and choose **Save project**.
+2. On iPhone or iPad, choose **Save to Files** in the share sheet. On a Mac, choose a folder in the Save dialog. Transfer the saved file to the other device.
+3. On the other device, save its current project if you want to keep it. Then choose **Manage pack → Import project** and select the transferred file.
+
+A project with disc recordings saves as a `.modbuilder.zip` file. Import the whole ZIP so the recordings travel with the artwork. Other projects save as `.modbuilder.json`.
+
+## Try an export in Minecraft
+
+**Bedrock Edition.** Choose **Bedrock** and **Export for Minecraft**. Open the exported `.mcaddon` with Minecraft and activate its packs in a test world. If the combined add-on fails to import, try the individual `.mcpack` files in the export screen.
+
+**Java Edition.** Choose **Java** and **Export Java source**. On a computer, unzip the file and follow its README to build the Fabric mod for Minecraft Java Edition 1.21.1. The export includes source code and build instructions.

@@ -1,0 +1,22 @@
+---
+layout: page
+title: Apps
+description: Explore apps by Luiz Pizzato and find their App Store listings, support and privacy policies.
+permalink: /apps/
+---
+{% assign released_apps = site.pages | where: "app_released", true | sort: "title" %}
+<ul class="app-directory">
+  {% for app in released_apps %}
+    <li>
+      <a class="app-card" href="{{ app.url | relative_url }}">
+        <span class="app-card-copy">
+          <img class="app-icon" src="{{ app.app_icon | relative_url }}" alt="" width="68" height="68">
+          <strong>{{ app.title | escape }}</strong>
+          <span>{{ app.description | escape }}</span>
+          <span class="app-card-link">Explore {{ app.title | escape }} <span aria-hidden="true">→</span></span>
+        </span>
+        {% if app.directory_image %}<img class="app-card-preview" src="{{ app.directory_image | relative_url }}" alt="" width="180" height="360">{% endif %}
+      </a>
+    </li>
+  {% endfor %}
+</ul>
