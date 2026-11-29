@@ -1,0 +1,17 @@
+.voidcreate-header video,
+.voidcreate-moonstone video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  background: #112638;
+}
+.page-content .voidcreate-header {
+  margin-bottom: 1.5rem;
+}
+@media (max-width: 600px) {
+  .voidcreate-header video {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+}
