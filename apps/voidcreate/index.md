@@ -9,9 +9,30 @@ parent_title: Apps
 parent_url: /apps/
 ---
 
+<link rel="stylesheet" href="{{ '/apps/voidcreate/media/promo.css' | relative_url }}">
+<script defer src="{{ '/apps/voidcreate/media/promo.js' | relative_url }}"></script>
+
+<figure class="app-workshop-shot voidcreate-header">
+  <video id="voidcreate-header" controls playsinline muted loop preload="none" width="1470" height="630" poster="{{ '/apps/voidcreate/media/voidcreate-header.webp' | relative_url }}" aria-label="VoidCreate workshop preview" aria-describedby="voidcreate-header-description">
+    <source src="{{ '/apps/voidcreate/media/voidcreate-header.mp4' | relative_url }}" type="video/mp4">
+    <a href="{{ '/apps/voidcreate/media/voidcreate-header.mp4' | relative_url }}">Play the VoidCreate workshop preview</a>
+  </video>
+  <figcaption id="voidcreate-header-description">Build your first mod, paint your own dragon and compose a theme song.</figcaption>
+</figure>
+
 Paint a block face by face, give an item a behaviour, or turn a recording into a music disc. VoidCreate is an offline workshop for making things to try in Minecraft. The editor saves your work on your device and runs without an account, ads, analytics or tracking.
 
 **Release status** · In development for iPhone, iPad and Mac.
+
+## Build a Moonstone and code a moonrise
+
+<figure class="app-workshop-shot voidcreate-moonstone">
+  <video controls playsinline muted loop preload="none" width="960" height="640" poster="{{ '/apps/voidcreate/media/voidcreate-moonstone.webp' | relative_url }}" aria-label="Moonstone block demonstration" aria-describedby="voidcreate-moonstone-description">
+    <source src="{{ '/apps/voidcreate/media/voidcreate-moonstone.mp4' | relative_url }}" type="video/mp4">
+    <a href="{{ '/apps/voidcreate/media/voidcreate-moonstone.mp4' | relative_url }}">Play the Moonstone demonstration</a>
+  </video>
+  <figcaption id="voidcreate-moonstone-description">Paint a gold crescent onto a custom block and give it a rule. When a player sneaks and taps the Moonstone, night falls.</figcaption>
+</figure>
 
 ## Give a creation a behaviour
 
