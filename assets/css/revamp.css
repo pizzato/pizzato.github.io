@@ -1117,12 +1117,13 @@ a.bento-impact:hover .impact-metric { color: var(--primary); }
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 740px) {
   .site-nav-wrap { padding: 10px 16px; }
-
   .nav-links { display: none; }
   .nav-hamburger { display: flex; }
+}
 
+@media (max-width: 640px) {
   .bento-wrap { padding: 16px 16px 0; }
 
   .bento-grid {
