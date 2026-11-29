@@ -12,11 +12,18 @@ layout: compress
 
     <main class="page-layout">
       <header class="page-header">
-        <a class="back-btn" href="{{ site.url }}/">
+        <a class="back-btn" href="{{ page.parent_url | default: '/' | relative_url }}">
           <i class="fa-solid fa-arrow-left" style="font-size:11px"></i>
-          Home
+          {{ page.parent_title | default: 'Home' }}
         </a>
+        {% if page.app_icon %}
+        <div class="app-heading">
+          <img class="app-icon" src="{{ page.app_icon | relative_url }}" alt="" width="72" height="72">
+          <h1 id="{{ page.title | slugify }}" class="display-md">{{ page.title }}</h1>
+        </div>
+        {% else %}
         <h1 class="display-md">{{ page.title }}</h1>
+        {% endif %}
       </header>
 
       <div class="page-content">
