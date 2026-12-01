@@ -15,12 +15,12 @@ after the run. With --cache-dir, cached pages are reused unless --refresh is set
 Raw source pages must stay outside the served spielbotmusic directory.
 
 This reads public YouTube playlist pages without credentials or an API key.
-It refreshes the explicit artist roster below and the channel's uploads playlist;
-it does not discover new artist playlists. Playlists prefixed "Album:" are ignored.
-Order, collaborations, repeated entries, Shorts, original
-titles, and item-level channel evidence are preserved. Missing item metadata may
-be supplemented from the same video in the collection only when that item's
-channel ID matches Spielbot Music.
+It refreshes configured artist and released album playlists, the collection and
+channel uploads. Playlists prefixed "Album:" are excluded from the artist roster.
+Order, collaborations, repeated entries, Shorts, original titles, and item-level
+channel evidence are preserved. Missing artist and album track metadata may be
+supplemented from a matching collection or upload entry with the Spielbot Music
+channel ID.
 
 Missing or invalid required thumbnails are downloaded before every catalogue
 write. --download-thumbnails additionally refreshes existing video thumbnails
@@ -65,6 +65,10 @@ ARTISTS = [
     ("ixovel", "IXØVEL", "PLW48zww8S06s"),
 ]
 COLLECTION = ("ai-music-video-network", "Stephen Spielbot Music", "PLS5WTo4e7mhQ")
+ALBUMS = [
+    ("orchid-and-oxide", "Orchid and Oxide", "PLDxc9IcbAr2U"),
+    ("petals-in-the-crossfire", "Petals in the Crossfire", "PLH3MtM51lzok"),
+]
 UPLOADS = ("channel-uploads", "Channel uploads", "UU" + CHANNEL_ID[2:])
 MAX_PAGE_BYTES = 20 * 1024 * 1024
 MAX_IMAGE_BYTES = 10 * 1024 * 1024
@@ -518,10 +522,9 @@ def existing_thumbnail_valid(path):
 
 
 def download_thumbnails(catalogue, asset_dir, refresh_all=False):
-    videos = {video["id"]: video for artist in catalogue["artists"] for video in artist["videos"]}
-    for source in (catalogue.get("collection"), catalogue.get("uploads")):
-        if source:
-            videos.update({video["id"]: video for video in source["videos"]})
+    sources = [*catalogue["artists"], *catalogue.get("albums", []),
+               catalogue.get("collection"), catalogue.get("uploads")]
+    videos = {video["id"]: video for source in sources if source for video in source["videos"]}
     tasks = [(video, asset_dir / "videos" / (video_id + ".jpg")) for video_id, video in videos.items()]
     artist_fallbacks = [(artist["videos"][0]["thumbnail"], asset_dir / "artists" / (artist["id"] + ".jpg"))
                        for artist in catalogue["artists"] if artist["videos"]]
@@ -548,8 +551,7 @@ def is_album_playlist(name):
 
 
 def extract_music_playlist(spec, cache_dir, refresh):
-    # Albums will get a separate release experience later. Do not import them
-    # as artist playlists, including when an existing playlist is renamed.
+    # A playlist can be renamed to an album after its artist entry was configured.
     if is_album_playlist(spec[1]):
         return None
     return extract_playlist(spec, cache_dir, refresh, exclude_albums=True)
@@ -559,6 +561,7 @@ def run(options, cache_dir):
     with ThreadPoolExecutor(max_workers=4) as pool:
         artists = [artist for artist in pool.map(
             lambda spec: extract_music_playlist(spec, cache_dir, options.refresh), ARTISTS) if artist]
+        albums = list(pool.map(lambda spec: extract_playlist(spec, cache_dir, options.refresh), ALBUMS))
     collection = extract_music_playlist(COLLECTION, cache_dir, options.refresh)
     uploads = extract_playlist(UPLOADS, cache_dir, options.refresh)
     if any(video.get("channelId") != CHANNEL_ID for video in uploads["videos"]):
@@ -566,8 +569,8 @@ def run(options, cache_dir):
     sources = [source for source in (collection, uploads) if source]
     lookup = {video["id"]: (video, source["sourceUrl"])
               for source in sources for video in source["videos"]}
-    for artist in artists:
-        for video in artist["videos"]:
+    for playlist in artists + albums:
+        for video in playlist["videos"]:
             match, source_url = lookup.get(video["id"], ({}, ""))
             if match.get("channelId") == CHANNEL_ID:
                 inherited = False
@@ -579,10 +582,10 @@ def run(options, cache_dir):
                     video["metadataSourceUrl"] = source_url
     result = {"schemaVersion": 1, "channel": "Stephen Spielbot Music", "channelUrl": CHANNEL_URL,
               "channelId": CHANNEL_ID,
-              "fetchedAt": min(item["sourceFetchedAt"] for item in artists + sources),
+              "fetchedAt": min(item["sourceFetchedAt"] for item in artists + albums + sources),
               "generatedAt": datetime.now(timezone.utc).isoformat(),
-              "sourceMethod": "Public YouTube artist, collection and channel uploads playlists. Source order preserved; Album: playlists excluded.",
-              "artists": artists, "collection": collection, "uploads": uploads}
+              "sourceMethod": "Public YouTube artist, released album, collection and channel uploads playlists. Source order preserved.",
+              "artists": artists, "albums": albums, "collection": collection, "uploads": uploads}
     download_thumbnails(result, options.output.parent, refresh_all=options.download_thumbnails)
     atomic_write(options.output, (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
     print("Catalogue saved to " + str(options.output))

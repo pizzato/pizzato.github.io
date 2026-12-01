@@ -76,13 +76,16 @@ class MusicThumbnailTests(unittest.TestCase):
             with self.subTest(content=content):
                 self.assertIsNone(catalogue.jpeg_dimensions(content))
 
-    def test_uploads_only_artwork_is_downloaded_once_with_overlapping_sources(self):
+    def test_album_and_upload_artwork_is_downloaded_once_per_video(self):
         extra = {"id": "aaaaaaaaaaa", "thumbnail": "https://i.ytimg.com/vi/aaaaaaaaaaa/hqdefault.jpg"}
+        album_only = {"id": "bbbbbbbbbbb", "thumbnail": "https://i.ytimg.com/vi/bbbbbbbbbbb/hqdefault.jpg"}
         data = {"artists": [], "collection": {"videos": [self.video]},
+                "albums": [{"videos": [album_only, self.video]}],
                 "uploads": {"videos": [self.video, extra]}}
         with patch.object(catalogue, "thumbnail_content", return_value=jpeg(1280, 720)) as fetch:
             catalogue.download_thumbnails(data, self.root)
-        self.assertEqual(fetch.call_count, 2)
+        self.assertEqual(fetch.call_count, 3)
+        self.assertTrue(catalogue.existing_thumbnail_valid(self.root / "videos/bbbbbbbbbbb.jpg"))
         self.assertTrue(catalogue.existing_thumbnail_valid(self.root / "videos/aaaaaaaaaaa.jpg"))
         self.assertTrue(catalogue.existing_thumbnail_valid(self.root / ("videos/" + self.video["id"] + ".jpg")))
 
