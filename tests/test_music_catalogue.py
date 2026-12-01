@@ -18,6 +18,7 @@ catalogue = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(catalogue)
 
 ARTIST = ("test-artist", "Test Artist", "PL_test_artist")
+ALBUM = ("test-release", "Test Release", "PL_test_release")
 COLLECTION = ("test-collection", "Test Collection", "PL_test_collection")
 UPLOADS = ("channel-uploads", "Channel uploads", "UU_test_uploads")
 FIRST = ("aaaaaaaaaaa", "First song")
@@ -72,6 +73,7 @@ class MusicCatalogueTests(unittest.TestCase):
             output=self.output, refresh=False, download_thumbnails=False)
         self.addCleanup(patch.stopall)
         patch.object(catalogue, "ARTISTS", [ARTIST]).start()
+        patch.object(catalogue, "ALBUMS", []).start()
         patch.object(catalogue, "COLLECTION", COLLECTION).start()
         patch.object(catalogue, "UPLOADS", UPLOADS).start()
 
@@ -139,7 +141,7 @@ class MusicCatalogueTests(unittest.TestCase):
             catalogue.run(self.options, self.cache)
         self.assertEqual(self.output.read_bytes(), original)
 
-    def test_album_named_playlist_is_not_fetched(self):
+    def test_album_named_artist_playlist_is_not_fetched(self):
         self.write_sources([FIRST])
         album = ("album", "Album: VÆZURI - Petals in the Crossfire", "PL_album")
         with patch.object(catalogue, "ARTISTS", [ARTIST, album]), \
@@ -149,7 +151,34 @@ class MusicCatalogueTests(unittest.TestCase):
         result = json.loads(self.output.read_text())
         self.assertEqual([artist["id"] for artist in result["artists"]], [ARTIST[0]])
         self.assertNotIn(album, [call.args[0] for call in fetch.call_args_list])
-        self.assertNotIn("albums", result)
+        self.assertEqual(result["albums"], [])
+
+    def test_released_albums_preserve_release_and_track_order(self):
+        self.write_sources([FIRST])
+        second_album = ("another-release", "Another Release", "PL_another_release")
+        self.write_page(ALBUM, [SECOND, FIRST, SECOND])
+        self.write_page(second_album, [THIRD])
+        with patch.object(catalogue, "ALBUMS", [ALBUM, second_album]), \
+                patch.object(catalogue, "download_thumbnails"):
+            catalogue.run(self.options, self.cache)
+        result = json.loads(self.output.read_text())
+        self.assertEqual([album["id"] for album in result["albums"]], [ALBUM[0], second_album[0]])
+        album = result["albums"][0]
+        self.assertEqual(album["playlistUrl"], "https://www.youtube.com/playlist?list=" + ALBUM[2])
+        self.assertEqual([v["id"] for v in album["videos"]], [SECOND[0], FIRST[0], SECOND[0]])
+        self.assertEqual([v["playlistIndex"] for v in album["videos"]], [1, 2, 3])
+        self.assertEqual([artist["id"] for artist in result["artists"]], [ARTIST[0]])
+
+    def test_incomplete_album_preserves_previous_catalogue(self):
+        self.write_sources([FIRST])
+        self.write_page(ALBUM, [SECOND], reported_count=2)
+        original = self.seed_catalogue()
+        with patch.object(catalogue, "ALBUMS", [ALBUM]), \
+                patch.object(catalogue, "download_thumbnails") as thumbnails:
+            with self.assertRaisesRegex(catalogue.RefreshError, "Incomplete playlist Test Release"):
+                catalogue.run(self.options, self.cache)
+        thumbnails.assert_not_called()
+        self.assertEqual(self.output.read_bytes(), original)
 
     def test_playlist_renamed_to_album_is_excluded(self):
         self.write_sources([FIRST])

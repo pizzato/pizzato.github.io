@@ -6,9 +6,10 @@ This is a complete static HTML document without Jekyll front matter. The existin
 
 ## Content
 
-- `index.html`: artist gallery, contact information and page structure. The contact email `spielbot@pizzato.cc` and links to YouTube, Spotify, Instagram and X are visible in About and the footer without JavaScript.
+- `index.html`: album releases, artist gallery, contact information and page structure. Each release links to its streaming platforms and its official YouTube playlist, including when JavaScript is disabled.
+- `assets/albums/`: square release covers from Apple Music, stored locally.
 - `assets/catalogue.json`: verified public YouTube playlist metadata and source provenance.
-- `assets/app.js`: video search, artist filtering, shareable artist/video links, accessible playlist dialog and click-to-load YouTube player.
+- `assets/app.js`: video search, artist filtering, shareable artist, album and video links, accessible playlist dialog and click-to-load YouTube player.
 - `assets/styles.css`: responsive Electric Poster design.
 - `assets/player-sync.js`: observes native YouTube playlist changes so the video frame follows each selected song.
 - `assets/artists/` and `assets/videos/`: curated high-resolution artist portraits and local video thumbnails.
@@ -41,7 +42,7 @@ Failed or incomplete retrieval is retried up to three times and never publishes 
 
 Updates follow both the ten configured artist playlists / Stephen Spielbot Music collection and the channel’s complete public uploads playlist. New uploads appear even before they are added to a curated playlist, under **More from Spielbot**. Videos present in multiple sources appear only once in the gallery, while retaining all their artist memberships. Titles, playlist ordering, additions/removals and video thumbnails refresh automatically. The job reads anonymous public YouTube sources and does not access private uploads.
 
-Playlists whose names start with `Album:` (case-insensitive) are excluded. No Album section is built yet. Ignoring an album playlist does not hide an already-public video that also appears in the uploads list or an existing artist playlist. New artist playlists still require configuration; the job does not automatically import every playlist from the channel.
+The Albums section features releases available across streaming platforms. To add a release, add its YouTube playlist to `ALBUMS` in the refresh utility, put its cover in `assets/albums/`, and add a card to `index.html` with the same release ID and its streaming link. The daily job refreshes the album tracklists in YouTube order. Album links such as `#album/orchid-and-oxide` open the on-site player. Playlists prefixed `Album:` are excluded from the artist roster, and videos that also appear on artist playlists or in uploads retain their existing gallery entries.
 
 The artist roster is explicit in the utility. When adding an artist, add its verified playlist entry there and its static card in `index.html`. Public playlist pagination follows YouTube’s web continuation commands with bounded requests and count verification. A changed YouTube page format, invalid continuation, ownership mismatch or incomplete playlist causes a clear failure instead of replacing the catalogue with partial results.
 

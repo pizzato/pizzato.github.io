@@ -3,9 +3,9 @@
   "channel": "Stephen Spielbot Music",
   "channelUrl": "https://www.youtube.com/@SpielbotMusic",
   "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
-  "fetchedAt": "2026-12-01T08:44:35.569655+00:00",
-  "generatedAt": "2026-12-01T08:44:36.925210+00:00",
-  "sourceMethod": "Public YouTube artist, collection and channel uploads playlists. Source order preserved; Album: playlists excluded.",
+  "fetchedAt": "2026-12-01T10:41:57.943126+00:00",
+  "generatedAt": "2026-12-01T10:42:01.272759+00:00",
+  "sourceMethod": "Public YouTube artist, released album, collection and channel uploads playlists. Source order preserved.",
   "artists": [
     {
       "id": "dayo-ember",
@@ -76,9 +76,9 @@
       "sourceStats": [
         "5 videos",
         "No views",
-        "Last updated on Nov 22, 2026"
+        "Last updated on 22 Nov 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.609422+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:58.007657+00:00",
       "verifiedCount": 5,
       "uniqueVideoCount": 5,
       "complete": true,
@@ -137,9 +137,9 @@
       "sourceStats": [
         "3 videos",
         "1 view",
-        "Last updated on Nov 7, 2026"
+        "Last updated on 7 Nov 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.610922+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:58.056126+00:00",
       "verifiedCount": 3,
       "uniqueVideoCount": 3,
       "complete": true,
@@ -198,9 +198,9 @@
       "sourceStats": [
         "3 videos",
         "2 views",
-        "Last updated on Nov 22, 2026"
+        "Last updated on 22 Nov 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.590393+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:57.943126+00:00",
       "verifiedCount": 3,
       "uniqueVideoCount": 3,
       "complete": true,
@@ -222,7 +222,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=HMF2wV4-4ZY&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/HMF2wV4-4ZY/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD5WKjr2S4oo4RXifgNcGoYbuyTEQ",
+          "thumbnail": "https://i.ytimg.com/vi/HMF2wV4-4ZY/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLCLpe81MdoV_PmrXWxCDIiuoYOdQA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -235,7 +235,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=TE73dkHco-0&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/TE73dkHco-0/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCh9LH0dNZIxi7HfO9x5BK9bE3Nig",
+          "thumbnail": "https://i.ytimg.com/vi/TE73dkHco-0/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLAN8NQSrf65juAKrclhvzoNrwJxLQ",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -248,7 +248,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=7J89Oynad70&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/7J89Oynad70/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBejRfUmpDW5oJO2dPF6mL0d_OO4g",
+          "thumbnail": "https://i.ytimg.com/vi/7J89Oynad70/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLAmKvvm2PLJvuLjnHZlMJr_PrUsOA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -261,7 +261,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=yXDpdOAZ44E&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/yXDpdOAZ44E/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLB9DdHUsWFz-EkO5d_qV6nrdvOC_g",
+          "thumbnail": "https://i.ytimg.com/vi/yXDpdOAZ44E/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLDYbHCEG3aVE7d1wXxsvoOuJXmzgw",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -274,7 +274,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=t8eXrnsW6ow&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/t8eXrnsW6ow/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBeqV3IJLQOJhPaKD2580aeD1NGlw",
+          "thumbnail": "https://i.ytimg.com/vi/t8eXrnsW6ow/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLC01EOakM1zcSmU3pnb7ogPM9l57g",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -287,7 +287,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=4dqJwE8huL4&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/4dqJwE8huL4/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD_escVMchGfPHOWCDWsBzFqPRcZg",
+          "thumbnail": "https://i.ytimg.com/vi/4dqJwE8huL4/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLBJvfdU51S1_I-OdR-iFBME2JGW1w",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -300,7 +300,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=WHDWlDrca5g&list=PLN8w79OveH3I&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/WHDWlDrca5g/oar2.jpg?sqp=-oaymwEYCNAFENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLCUlRjOPaorWcXd70dDB_sgmHSeVQ",
+          "thumbnail": "https://i.ytimg.com/vi/WHDWlDrca5g/oar2.jpg?sqp=-oaymwEcCNAFENAFSFqQAgHyq4qpAwsIARUAAIhCuAL3GA==&rs=AOn4CLBkZgot6kL4YIm6CM7H5bw8EgkSvg",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -313,7 +313,7 @@
         "3 views",
         "Updated 5 days ago"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.569655+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:57.978096+00:00",
       "verifiedCount": 7,
       "uniqueVideoCount": 7,
       "complete": true,
@@ -359,9 +359,9 @@
       "sourceStats": [
         "2 videos",
         "No views",
-        "Last updated on Sep 25, 2026"
+        "Last updated on 25 Sept 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.841745+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:58.536485+00:00",
       "verifiedCount": 2,
       "uniqueVideoCount": 2,
       "complete": true,
@@ -383,7 +383,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=aev5VmQCues&list=PLT9A8FuBHlM8&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/aev5VmQCues/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLAzSSmVZUvtlM-KtKjznT_nm4wkRw",
+          "thumbnail": "https://i.ytimg.com/vi/aev5VmQCues/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLA8A7jvfhTqEKaE4KqbHY99Fe-g0g",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -396,7 +396,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=yQ6f7SX0dVs&list=PLT9A8FuBHlM8&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/yQ6f7SX0dVs/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLBSPLCDsZWPtkyM8A7CrfijivXgIA",
+          "thumbnail": "https://i.ytimg.com/vi/yQ6f7SX0dVs/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAHr8Ohr75_QmyVSMToIzcXQ4KDYA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -409,7 +409,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=cbczzU8FmJs&list=PLT9A8FuBHlM8&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/cbczzU8FmJs/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLAPqZPmbGFDnhoc0I-R0VEmIMIR9g",
+          "thumbnail": "https://i.ytimg.com/vi/cbczzU8FmJs/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLA4Xm1PFfQZDKwP-vxslJ-KZkTe_w",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -422,7 +422,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=l5Q7iHwKttA&list=PLT9A8FuBHlM8&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/l5Q7iHwKttA/hq720.jpg?sqp=-oaymwEcCNAFENAFSFryq4qpAw4IARUAAIhC0AEBuALzGA==&rs=AOn4CLCjWkLhFzwuDMlT9cuWhV1ZYu7chw",
+          "thumbnail": "https://i.ytimg.com/vi/l5Q7iHwKttA/hq720.jpg?sqp=-oaymwEYCNAFENAFSFryq4qpAwoIARUAAIhC0AEB&rs=AOn4CLCVHEWwBHt0JMFK6gfrSzEZVfKVgg",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -433,9 +433,9 @@
       "sourceStats": [
         "4 videos",
         "2 views",
-        "Last updated on Nov 22, 2026"
+        "Last updated on 22 Nov 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.863060+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:58.491068+00:00",
       "verifiedCount": 4,
       "uniqueVideoCount": 4,
       "complete": true,
@@ -613,7 +613,7 @@
         "32 views",
         "Updated yesterday"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.913137+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:58.567696+00:00",
       "verifiedCount": 12,
       "uniqueVideoCount": 12,
       "complete": true,
@@ -699,9 +699,9 @@
       "sourceStats": [
         "6 videos",
         "2 views",
-        "Last updated on Nov 13, 2026"
+        "Last updated on 13 Nov 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:35.892552+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:58.796634+00:00",
       "verifiedCount": 6,
       "uniqueVideoCount": 5,
       "complete": true,
@@ -799,9 +799,9 @@
       "sourceStats": [
         "6 videos",
         "7 views",
-        "Last updated on Oct 17, 2026"
+        "Last updated on 17 Oct 2026"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:36.141603+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:59.078487+00:00",
       "verifiedCount": 6,
       "uniqueVideoCount": 6,
       "complete": true,
@@ -979,11 +979,319 @@
         "10 views",
         "Updated 3 days ago"
       ],
-      "sourceFetchedAt": "2026-12-01T08:44:36.165847+00:00",
+      "sourceFetchedAt": "2026-12-01T10:41:59.201343+00:00",
       "verifiedCount": 12,
       "uniqueVideoCount": 12,
       "complete": true,
       "hasContinuation": false
+    }
+  ],
+  "albums": [
+    {
+      "id": "orchid-and-oxide",
+      "name": "Orchid and Oxide",
+      "playlistId": "PLDxc9IcbAr2U",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLDxc9IcbAr2U",
+      "imageVideoId": "XH5BNXLYcfk",
+      "reportedVideoCount": 9,
+      "description": "",
+      "videos": [
+        {
+          "id": "XH5BNXLYcfk",
+          "title": "IXØVEL - Orchid and Oxide",
+          "duration": "0:32",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=XH5BNXLYcfk&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/XH5BNXLYcfk/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDyTmgQqs2eSACE6yIQSGv5yFE5Jw",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "ERPvJBnyHlI",
+          "title": "IXØVEL - Infinite Take",
+          "duration": "2:02",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=ERPvJBnyHlI&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/ERPvJBnyHlI/hq720.jpg?sqp=-oaymwEYCNAFENAFSFryq4qpAwoIARUAAIhC0AEB&rs=AOn4CLDSk3QSxjF714QKA9Qf8yTiFbNPiQ",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "3RQ6uL2YWZg",
+          "title": "IXØVEL - The Mirror Knows My Name",
+          "duration": "1:37",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=3RQ6uL2YWZg&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/3RQ6uL2YWZg/hq720.jpg?sqp=-oaymwEYCNAFENAFSFryq4qpAwoIARUAAIhC0AEB&rs=AOn4CLD4N00pm5A1EKkfXIeafG5swR6Nrg",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "mPSfIQI24iY",
+          "title": "IXØVEL - Midnight in the Algorithm",
+          "duration": "2:16",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=mPSfIQI24iY&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/mPSfIQI24iY/oar2.jpg?sqp=-oaymwEYCNAFENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLADeU6rzJfy333F-kc4ZtbRRq1TCg",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "c_ili4KNbGA",
+          "title": "IXØVEL - Maps Drawn in Dust",
+          "duration": "0:59",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=c_ili4KNbGA&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/c_ili4KNbGA/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAiIUSQsI_TkJufjf6XsvV559Pbwg",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "fzCFdS_cR3E",
+          "title": "IXØVEL - Leaving at Violet Hour",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=fzCFdS_cR3E&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/fzCFdS_cR3E/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBdi-rkG3BzpN5mWNs4jZl-sAGEug",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "zWmtTYLL728",
+          "title": "IXØVEL - The Day the Colours Left",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=zWmtTYLL728&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/zWmtTYLL728/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAMX1Bl-TsOqQEhhkELMisTbB0gAg",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "rhHkbN3BB5k",
+          "title": "IXØVEL - The Night I Became No One",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=rhHkbN3BB5k&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/rhHkbN3BB5k/oardefault.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBHT22cIFwSIKUYpIzvClOyBMZiNw",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "OcQCnSWW_TQ",
+          "title": "IXØVEL - The Ocean in My Pocket",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=OcQCnSWW_TQ&list=PLDxc9IcbAr2U&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/OcQCnSWW_TQ/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDspOZ5ATi1uyhnkpP9ibJXIxYfpA",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLDxc9IcbAr2U",
+      "sourceStats": [
+        "9 videos",
+        "6 views",
+        "Last updated on 23 Nov 2026"
+      ],
+      "sourceFetchedAt": "2026-12-01T10:41:59.889347+00:00",
+      "verifiedCount": 9,
+      "uniqueVideoCount": 9,
+      "complete": true,
+      "hasContinuation": false,
+      "metadataTitle": "Album: IXØVEL - Orchid and Oxide"
+    },
+    {
+      "id": "petals-in-the-crossfire",
+      "name": "Petals in the Crossfire",
+      "playlistId": "PLH3MtM51lzok",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLH3MtM51lzok",
+      "imageVideoId": "BAKv0lsW_MU",
+      "reportedVideoCount": 11,
+      "description": "Album by VÆZURI",
+      "videos": [
+        {
+          "id": "BAKv0lsW_MU",
+          "title": "VÆZURI — Sworn to the Falling Sky",
+          "duration": "1:35",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=BAKv0lsW_MU&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/BAKv0lsW_MU/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDoxCtTdddQZsyh7e_kvLs9LtTS6Q",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "5PzuSzOI5QE",
+          "title": "VÆZURI — Blood and Cherry Snow",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=5PzuSzOI5QE&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/5PzuSzOI5QE/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBGY3Qekg71YWGRctg_i7ljY5wFgw",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "rFHN59Mq-Iw",
+          "title": "VÆZURI — The Silence Before the Strike",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=rFHN59Mq-Iw&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/rFHN59Mq-Iw/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDlUCCbsLRXvaIRpmMSCXkC_eONkg",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "w4ylYVmJ4jg",
+          "title": "VÆZURI — The Second Time I Left",
+          "duration": "2:03",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=w4ylYVmJ4jg&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/w4ylYVmJ4jg/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCjaXwYl7aj4lVFCPq_9IpOXGdN8A",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "38UtCWo07eU",
+          "title": "VÆZURI — Velvet Damage",
+          "duration": "1:31",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=38UtCWo07eU&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/38UtCWo07eU/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAG6d-Z17U0SPpoEYUuUYI2smYjNA",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "PTDYj2lJIH8",
+          "title": "VÆZURI - Wild Heart Parade",
+          "duration": "1:05",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=PTDYj2lJIH8&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/PTDYj2lJIH8/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBEM-IM1aAOj5mPpnU5noWvG-Mghw",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "iAULVVRdOW0",
+          "title": "VÆZURI - Crown of Broken Cels",
+          "duration": "1:02",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=iAULVVRdOW0&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/es/vi/iAULVVRdOW0/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDru8O-b_UHdUDbxDHz_3gDr-rnxA&usqp=CCE",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "qxZ6AnMhar4",
+          "title": "VÆZURI - Hallucinating Your Name",
+          "duration": "1:38",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=qxZ6AnMhar4&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/qxZ6AnMhar4/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBTViifBhVkLhRElRaVc1ae8xOJ9A",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "VMiZ7xa4pDc",
+          "title": "VÆZURI - Sugar and Gunpowder",
+          "duration": "0:34",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=VMiZ7xa4pDc&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/VMiZ7xa4pDc/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD-tY7-60A8kUjvgtyqVtV5JKISCQ",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "YS5yj37eauU",
+          "title": "VÆZURI - I Keep Your Voice on Loop",
+          "duration": "0:58",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=YS5yj37eauU&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/YS5yj37eauU/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDi7YjQXA9rOKJvvm0opV2J2bHJTA",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        },
+        {
+          "id": "jwl9mUQoBSQ",
+          "title": "VÆZURI - Static Between Heartbeats",
+          "duration": "2:16",
+          "format": "short",
+          "playlistIndex": 1,
+          "url": "https://www.youtube.com/watch?v=jwl9mUQoBSQ&list=PLH3MtM51lzok&index=1",
+          "thumbnail": "https://i.ytimg.com/vi/jwl9mUQoBSQ/oar2.jpg?sqp=-oaymwEYCNAFENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLDmQUaFHYJAcf6OZnGq63t8uOJRhw",
+          "channel": "Stephen Spielbot Music",
+          "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
+          "channelUrl": "https://www.youtube.com/@SpielbotMusic",
+          "metadataSourceUrl": "https://www.youtube.com/playlist?list=UUm0coTP4Ztr91F5ZyYZwXTQ"
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLH3MtM51lzok",
+      "sourceStats": [
+        "11 videos",
+        "No views",
+        "Last updated on 21 Nov 2026"
+      ],
+      "sourceFetchedAt": "2026-12-01T10:41:59.842456+00:00",
+      "verifiedCount": 11,
+      "uniqueVideoCount": 11,
+      "complete": true,
+      "hasContinuation": false,
+      "metadataTitle": "Album: VÆZURI - Petals in the Crossfire"
     }
   ],
   "collection": {
@@ -1748,9 +2056,9 @@
     "sourceStats": [
       "68 videos",
       "5 views",
-      "Last updated on Nov 21, 2026"
+      "Last updated on 21 Nov 2026"
     ],
-    "sourceFetchedAt": "2026-12-01T08:44:36.549620+00:00",
+    "sourceFetchedAt": "2026-12-01T10:42:00.552160+00:00",
     "verifiedCount": 68,
     "uniqueVideoCount": 52,
     "complete": true,
@@ -2399,7 +2707,7 @@
       "1 view",
       "Updated yesterday"
     ],
-    "sourceFetchedAt": "2026-12-01T08:44:36.890045+00:00",
+    "sourceFetchedAt": "2026-12-01T10:42:01.200613+00:00",
     "verifiedCount": 57,
     "uniqueVideoCount": 57,
     "complete": true,

@@ -15,6 +15,7 @@
   const tracks = document.getElementById('track-list');
   const share = document.getElementById('share-artist');
   const sourceMap = new Map();
+  const albumMap = new Map();
   const videoMap = new Map();
   let catalogue;
   let videos = [];
@@ -65,14 +66,14 @@
   };
   const shortTitle = (video, source) => {
     if (!source || source.isCollection || source.isUploads) return video.title;
-    const escaped = source.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const escaped = (source.artistName || source.name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     return video.title.replace(new RegExp(`^(?:${escaped}\\s*[—–-]\\s*)+`, 'i'), '');
   };
 
   function prepareData(data) {
     if (!Array.isArray(data.artists)) throw new Error('Artist catalogue unavailable');
     catalogue = data;
-    const validVideo = video => /^[a-zA-Z0-9_-]{11}$/.test(video.id) && typeof video.title === 'string';
+    const validVideo = video => video && /^[a-zA-Z0-9_-]{11}$/.test(video.id) && typeof video.title === 'string';
     for (const artist of data.artists) {
       artist.videos = uniqueVideos(artist.videos.filter(validVideo));
       sourceMap.set(artist.id, artist);
@@ -94,6 +95,21 @@
       sourceMap.set(source.id, source);
       for (const video of source.videos) {
         if (!videoMap.has(video.id)) videoMap.set(video.id, {...video, artistIds: [], sourceId: source.id});
+      }
+    }
+    // The release cards remain usable when a cached catalogue predates albums.
+    if (Array.isArray(data.albums)) {
+      for (const card of document.querySelectorAll('article.album-card[data-album-id]')) {
+        const album = data.albums.find(item => item?.id === card.dataset.albumId);
+        if (!Array.isArray(album?.videos) || !album.videos.every(validVideo) || !album.playlistId || !album.playlistUrl) continue;
+        albumMap.set(album.id, {
+          ...album,
+          isAlbum: true,
+          name: card.querySelector('h3').textContent.trim(),
+          artistName: card.querySelector('.album-artist').textContent.trim(),
+          cover: card.querySelector('.album-cover img').src,
+          streamUrl: card.querySelector('.album-stream').href
+        });
       }
     }
     document.querySelectorAll('[data-open-artist]').forEach(link => {
@@ -167,12 +183,10 @@
   }
 
   function routeFor(source, video) {
-    return `#artist/${encodeURIComponent(source.id)}${video ? `/video/${encodeURIComponent(video.id)}` : ''}`;
+    return `#${source.isAlbum ? 'album' : 'artist'}/${encodeURIComponent(source.id)}${video ? `/video/${encodeURIComponent(video.id)}` : ''}`;
   }
 
-  function openArtist(sourceId, videoId, playNow = false) {
-    const source = sourceMap.get(sourceId);
-    if (!source || !source.videos.length) return;
+  function openPlaylist(source, videoId, playNow = false) {
     const video = source.videos.find(item => item.id === videoId) || source.videos[0];
     const route = routeFor(source, videoId ? video : null);
     if (!dialog.open) returnFocus = document.activeElement;
@@ -184,15 +198,22 @@
   function renderDialog(source, video, playNow) {
     selectedSource = source;
     selectedVideo = video;
+    dialog.classList.toggle('album-dialog', Boolean(source.isAlbum));
     document.title = `${source.name} — Stephen Spielbot Music`;
-    document.getElementById('dialog-eyebrow').textContent = source.isUploads ? 'THE CHANNEL' : source.isCollection ? 'THE COLLECTION' : 'THE ARTIST';
+    document.getElementById('dialog-eyebrow').textContent = source.isAlbum ? 'THE ALBUM' : source.isUploads ? 'THE CHANNEL' : source.isCollection ? 'THE COLLECTION' : 'THE ARTIST';
     document.getElementById('dialog-title').textContent = source.name;
-    document.getElementById('dialog-description').textContent = `${source.videos.length} videos. Find a song. Press play.`;
+    document.getElementById('dialog-description').textContent = source.isAlbum ? source.artistName : `${source.videos.length} videos. Find a song. Press play.`;
     const image = document.getElementById('dialog-portrait');
-    image.src = portrait(source);
+    image.src = source.cover || portrait(source);
     image.alt = `${source.name} artwork`;
+    const stream = document.getElementById('dialog-stream');
+    if (stream) {
+      stream.hidden = !source.isAlbum;
+      if (source.isAlbum) stream.href = source.streamUrl;
+    }
     document.getElementById('dialog-youtube').href = source.playlistUrl;
-    document.getElementById('dialog-count').textContent = `${source.videos.length} videos in this playlist`;
+    document.getElementById('playlist-heading').textContent = source.isAlbum ? 'Tracklist' : 'The playlist';
+    document.getElementById('dialog-count').textContent = source.isAlbum ? `${source.videos.length} tracks` : `${source.videos.length} videos in this playlist`;
     document.getElementById('share-fallback').hidden = true;
     share.textContent = 'Copy link';
     const fragment = document.createDocumentFragment();
@@ -270,7 +291,7 @@
       const play = element('button', 'player-start');
       play.type = 'button';
       const symbol = playIcon('player-start-symbol');
-      play.append(symbol, element('span', '', 'Play playlist'));
+      play.append(symbol, element('span', '', selectedSource.isAlbum ? 'Play album' : 'Play playlist'));
       play.addEventListener('click', () => selectVideo(selectedVideo, true));
       poster.append(art, play);
       player.append(poster);
@@ -302,32 +323,41 @@
   }
 
   function requestClose() {
+    const section = selectedSource?.isAlbum ? '#albums' : '#artists';
     closeView();
-    if (location.hash.startsWith('#artist/')) {
+    if (/^#(?:artist|album)\//.test(location.hash)) {
       if (history.state && history.state.spielbotDialog) history.back();
-      else history.replaceState(null, '', '#artists');
+      else {
+        history.replaceState(null, '', section);
+        document.querySelector(section)?.scrollIntoView();
+      }
     }
   }
 
   function handleRoute() {
     if (!catalogue) return;
     if (renderedRoute === location.hash && dialog.open) return;
-    const match = location.hash.match(/^#artist\/([a-z0-9-]+)(?:\/video\/([a-zA-Z0-9_-]{11}))?$/);
+    const match = location.hash.match(/^#(artist|album)\/([a-z0-9-]+)(?:\/video\/([a-zA-Z0-9_-]{11}))?$/);
     if (!match) { if (dialog.open) closeView(); return; }
-    const source = sourceMap.get(match[1]);
-    if (!source || !source.videos.length) return;
-    const video = source.videos.find(item => item.id === match[2]) || source.videos[0];
+    const source = (match[1] === 'album' ? albumMap : sourceMap).get(match[2]);
+    if (!source?.videos.length || !dialog.showModal) {
+      if (dialog.open) closeView();
+      if (match[1] === 'album') document.getElementById('albums')?.scrollIntoView();
+      return;
+    }
+    const video = source.videos.find(item => item.id === match[3]) || source.videos[0];
     if (!dialog.open) returnFocus = document.activeElement;
     renderDialog(source, video, false);
     renderedRoute = location.hash;
   }
 
   document.addEventListener('click', event => {
-    const link = event.target.closest('a[data-open-artist]');
+    const link = event.target.closest('a[data-open-artist], a[data-open-album]');
     if (!link || !catalogue || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (!sourceMap.has(link.dataset.openArtist)) return;
+    const source = link.dataset.openAlbum ? albumMap.get(link.dataset.openAlbum) : sourceMap.get(link.dataset.openArtist);
+    if (!source?.videos.length || !dialog.showModal) return;
     event.preventDefault();
-    openArtist(link.dataset.openArtist, link.dataset.videoId, Boolean(link.dataset.videoId));
+    openPlaylist(source, link.dataset.videoId, Boolean(link.dataset.videoId));
   });
   tracks.addEventListener('click', event => {
     const track = event.target.closest('[data-track-id]');
@@ -368,7 +398,7 @@
       if (!navigator.clipboard) throw new Error('Clipboard unavailable');
       await navigator.clipboard.writeText(location.href);
       share.textContent = 'Link copied';
-      document.getElementById('dialog-status').textContent = 'Artist link copied.';
+      document.getElementById('dialog-status').textContent = 'Link copied.';
     } catch {
       const fallback = document.getElementById('share-fallback');
       const input = document.getElementById('share-url');
