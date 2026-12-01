@@ -1,5 +1,13 @@
 [
   {
+    "type": "scholar",
+    "title": "Scaling Context Down for On-Device Tabular Foundation Models",
+    "url": "https://www.semanticscholar.org/paper/995cba34c8fb8843f4392512c75204d679033e6e",
+    "date": "2026-11-27",
+    "source": "Scholar",
+    "venue": ""
+  },
+  {
     "type": "medium",
     "title": "The language of customer journeys: inside CommBank C3",
     "url": "https://medium.com/@CommBankTechnology/the-language-of-customer-journeys-inside-commbank-c3-d47b4758112d",
