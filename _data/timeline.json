@@ -1,5 +1,15 @@
 [
   {
+    "type": "photo",
+    "title": "NeurIPS 2026 - Not For Noobs",
+    "subtitle": "YouTube",
+    "date": "2026-12-03",
+    "url": "https://www.youtube.com/watch?v=T7Xpd6hJGFY",
+    "image": "https://img.youtube.com/vi/T7Xpd6hJGFY/hqdefault.jpg",
+    "media_type": "photo",
+    "description": "Welcome to NeurIPS 2026 in Sydney."
+  },
+  {
     "title": "The language of customer journeys: inside CommBank C3",
     "subtitle": "Medium",
     "date": "2026-11-26",
