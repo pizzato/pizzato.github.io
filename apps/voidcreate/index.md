@@ -22,6 +22,8 @@ parent_url: /apps/
 
 Paint a block face by face, give an item a behaviour, or turn a recording into a music disc. VoidCreate is an offline workshop for making things to try in Minecraft. The editor saves your work on your device and runs without an account, ads, analytics or tracking.
 
+VoidCreate is an independent tool by Luiz Pizzato. It is not an official Minecraft product or approved by or associated with Mojang or Microsoft.
+
 **Release status** · In development for iPhone, iPad and Mac.
 
 ## Build a Moonstone and code a moonrise
