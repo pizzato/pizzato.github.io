@@ -1,4 +1,10 @@
-# Site TODO
+---
+layout: page
+title: Site TODO
+permalink: /TODO/
+sitemap: false
+noindex: true
+---
 
 - [ ] Add dedicated Projects page (LLMMe, GenAICam, PyHEAL, Octosocial)
 - [ ] Improve About page bio with stronger closing statement
