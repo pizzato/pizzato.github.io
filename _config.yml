@@ -74,8 +74,8 @@ medium:            '@pizzato'
 #xmpp:              username@server.com
 #hackernews:        username
 
-# Gems
-gems:
+# Plugins
+plugins:
   # - jekyll-mentions
   - jekyll-feed
   - jekyll-sitemap
@@ -87,5 +87,11 @@ jekyll-mentions:
 include:
   - .well-known
   
+defaults:
+  - scope:
+      path: auth/external/callback/index.html
+    values:
+      sitemap: false
+
 # Exclude list
 exclude: [README.md, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile]

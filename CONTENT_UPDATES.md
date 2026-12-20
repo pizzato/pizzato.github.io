@@ -1,4 +1,10 @@
-# Content Updates
+---
+layout: page
+title: Content Updates
+permalink: /CONTENT_UPDATES/
+sitemap: false
+noindex: true
+---
 
 This site now has a single content sync pipeline so the timeline, stream, personal page, and related generated data stay aligned.
 

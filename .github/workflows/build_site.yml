@@ -40,3 +40,16 @@ jobs:
 
       - name: Build Jekyll site
         run: bundle exec jekyll build
+
+      - name: Check generated sitemap
+        run: |
+          python - <<'PY'
+          from urllib.parse import urlsplit
+          from xml.etree import ElementTree
+
+          sitemap = ElementTree.parse("_site/sitemap.xml")
+          paths = {urlsplit(loc.text).path for loc in sitemap.findall(".//{*}loc")}
+          utilities = {"/404", "/TODO/", "/CONTENT_UPDATES/", "/auth/external/callback/"}
+          assert utilities.isdisjoint(paths), f"Utility URLs in sitemap: {utilities & paths}"
+          assert {"/", "/apps/", "/spielbotmusic/"} <= paths, "Missing public pages in sitemap"
+          PY
