@@ -18,7 +18,7 @@ tags:
 - radio
 ---
 
-On 702 ABC Sydney, talking about the ethics of online dating.
+On 702 ABC Sydney, talking about the ethics of online dating. Matthew Beard and I also took part in [the Ethics Centre panel on online dating]({% post_url 2015-04-01-the-ethics-of-online-dating-panel %}).
 
 
 
