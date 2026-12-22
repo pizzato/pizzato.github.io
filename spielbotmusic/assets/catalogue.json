@@ -3,8 +3,8 @@
   "channel": "Stephen Spielbot Music",
   "channelUrl": "https://www.youtube.com/@SpielbotMusic",
   "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
-  "fetchedAt": "2026-12-22T00:59:40.919459+00:00",
-  "generatedAt": "2026-12-22T00:59:42.634641+00:00",
+  "fetchedAt": "2026-12-22T23:32:57.872069+00:00",
+  "generatedAt": "2026-12-22T23:32:59.588704+00:00",
   "sourceMethod": "Public YouTube artist, released album, collection and channel uploads playlists. Source order preserved.",
   "artists": [
     {
@@ -87,9 +87,9 @@
       "sourceStats": [
         "6 videos",
         "No views",
-        "Updated 5 days ago"
+        "Updated 6 days ago"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:40.919459+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:57.917069+00:00",
       "verifiedCount": 6,
       "uniqueVideoCount": 6,
       "complete": true,
@@ -176,7 +176,7 @@
         "10 views",
         "Last updated on Dec 5, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:40.965673+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:57.872069+00:00",
       "verifiedCount": 5,
       "uniqueVideoCount": 5,
       "complete": true,
@@ -237,7 +237,7 @@
         "2 views",
         "Last updated on Nov 22, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:40.962657+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:57.920312+00:00",
       "verifiedCount": 3,
       "uniqueVideoCount": 3,
       "complete": true,
@@ -350,7 +350,7 @@
         "3 views",
         "Last updated on Nov 25, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:40.997949+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:57.922947+00:00",
       "verifiedCount": 7,
       "uniqueVideoCount": 7,
       "complete": true,
@@ -398,7 +398,7 @@
         "No views",
         "Last updated on Sep 25, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.242950+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.144494+00:00",
       "verifiedCount": 2,
       "uniqueVideoCount": 2,
       "complete": true,
@@ -522,9 +522,9 @@
       "sourceStats": [
         "8 videos",
         "2 views",
-        "Updated 7 days ago"
+        "Last updated on Dec 13, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.410225+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.234638+00:00",
       "verifiedCount": 8,
       "uniqueVideoCount": 8,
       "complete": true,
@@ -546,7 +546,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=2NFz-jP-Pro&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/2NFz-jP-Pro/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD5GVpQm4Zml0JxaiN-CVEq6ThT-g",
+          "thumbnail": "https://i.ytimg.com/vi/2NFz-jP-Pro/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLBkVYMFUea7k0FlvrsyJAsALPuG1w",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -559,7 +559,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=dafXJYbm9zo&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/dafXJYbm9zo/hq720.jpg?sqp=-oaymwEkCIwDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLBc4KXDGX7ZrR-CVn6wiuNsqmvmCA",
+          "thumbnail": "https://i.ytimg.com/vi/dafXJYbm9zo/hq720.jpg?sqp=-oaymwEoCIwDENAFSFryq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gB0AEBuALzGA==&rs=AOn4CLCv7LcEB_dDo7FTLL628Pv1mKFrLw",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -572,7 +572,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=BAKv0lsW_MU&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/BAKv0lsW_MU/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDoxCtTdddQZsyh7e_kvLs9LtTS6Q",
+          "thumbnail": "https://i.ytimg.com/vi/BAKv0lsW_MU/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLAbZrZi88ADJ66sIOvoz-f1mJbKOw",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -585,7 +585,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=5PzuSzOI5QE&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/5PzuSzOI5QE/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBGY3Qekg71YWGRctg_i7ljY5wFgw",
+          "thumbnail": "https://i.ytimg.com/vi/5PzuSzOI5QE/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLCiZTohDUK_yVckm4k40P5KUPg0RQ",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -598,7 +598,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=rFHN59Mq-Iw&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/rFHN59Mq-Iw/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDlUCCbsLRXvaIRpmMSCXkC_eONkg",
+          "thumbnail": "https://i.ytimg.com/vi/rFHN59Mq-Iw/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLCXwFenuBowqoyc4TVHP8puNNW9fQ",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -611,7 +611,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=w4ylYVmJ4jg&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/w4ylYVmJ4jg/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCjaXwYl7aj4lVFCPq_9IpOXGdN8A",
+          "thumbnail": "https://i.ytimg.com/vi/w4ylYVmJ4jg/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLBg1vfzk0-RgdIlNE9zNsg29bn7_g",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -624,7 +624,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=38UtCWo07eU&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/38UtCWo07eU/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAG6d-Z17U0SPpoEYUuUYI2smYjNA",
+          "thumbnail": "https://i.ytimg.com/vi/38UtCWo07eU/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLCEy-5TU_Y4GcZEw7pf2HavzgW5tQ",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -637,7 +637,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=PTDYj2lJIH8&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/PTDYj2lJIH8/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBEM-IM1aAOj5mPpnU5noWvG-Mghw",
+          "thumbnail": "https://i.ytimg.com/vi/PTDYj2lJIH8/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLCn0bfcVvc0SF23F9p7GIWxduhI4w",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -650,7 +650,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=iAULVVRdOW0&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/iAULVVRdOW0/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDHDEeRb10B5GMUneTKaYx07BO3gw",
+          "thumbnail": "https://i.ytimg.com/vi/iAULVVRdOW0/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLAKNQm69JOk8IQyAU2fJkkWiErG8g",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -663,7 +663,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=qxZ6AnMhar4&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/qxZ6AnMhar4/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBTViifBhVkLhRElRaVc1ae8xOJ9A",
+          "thumbnail": "https://i.ytimg.com/vi/qxZ6AnMhar4/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLAC8F7TxAQl2dxNjOYsIgnR19zypA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -676,7 +676,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=VMiZ7xa4pDc&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/VMiZ7xa4pDc/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD-tY7-60A8kUjvgtyqVtV5JKISCQ",
+          "thumbnail": "https://i.ytimg.com/vi/VMiZ7xa4pDc/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLDvp4CIG5siKJjUD7NvCPSN2wEphw",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -689,7 +689,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=YS5yj37eauU&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/YS5yj37eauU/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDi7YjQXA9rOKJvvm0opV2J2bHJTA",
+          "thumbnail": "https://i.ytimg.com/vi/YS5yj37eauU/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLByJm2X7cNFTwWs_s3HU0g_q4wx0w",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -702,7 +702,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=jwl9mUQoBSQ&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/jwl9mUQoBSQ/oar2.jpg?sqp=-oaymwEYCNAFENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLDmQUaFHYJAcf6OZnGq63t8uOJRhw",
+          "thumbnail": "https://i.ytimg.com/vi/jwl9mUQoBSQ/oar2.jpg?sqp=-oaymwEcCNAFENAFSFqQAgHyq4qpAwsIARUAAIhCuALzGA==&rs=AOn4CLBioHIwxPnr29WEJXH0LyNCNPA5BA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -715,7 +715,7 @@
         "32 views",
         "Last updated on Dec 1, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.293966+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.282135+00:00",
       "verifiedCount": 13,
       "uniqueVideoCount": 13,
       "complete": true,
@@ -739,7 +739,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=tNs5miY6zsM&list=PLfvMSgpo9BEY&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/tNs5miY6zsM/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYfyBKKCEwDw==&rs=AOn4CLBMmm61nVKSnFCgNB5rDieFCowPlg"
+          "thumbnail": "https://i.ytimg.com/vi/tNs5miY6zsM/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYfyBKKCEwD7gC9xg=&rs=AOn4CLBqV_2Qo-5VhgsDla3Y2imuPVqgMw"
         },
         {
           "id": "xN_2NHw3Q_Q",
@@ -750,7 +750,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 2,
           "url": "https://www.youtube.com/watch?v=xN_2NHw3Q_Q&list=PLfvMSgpo9BEY&index=2",
-          "thumbnail": "https://i.ytimg.com/vi/xN_2NHw3Q_Q/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYfyBBKCAwDw==&rs=AOn4CLCoCsyZd3FdtlAGl7MqieuIZuxuLQ"
+          "thumbnail": "https://i.ytimg.com/vi/xN_2NHw3Q_Q/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYfyBBKCAwD7gC9xg=&rs=AOn4CLBfIzuf2nuq-OnnOC-iLrbOSiuf5w"
         },
         {
           "id": "ekrWNcVbADs",
@@ -761,7 +761,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 3,
           "url": "https://www.youtube.com/watch?v=ekrWNcVbADs&list=PLfvMSgpo9BEY&index=3",
-          "thumbnail": "https://i.ytimg.com/vi/ekrWNcVbADs/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCyUAvbiNlpW2iqDAts5jC6ShxlDA"
+          "thumbnail": "https://i.ytimg.com/vi/ekrWNcVbADs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLBZug87ozTafc-OoKRYAO_pA88OrA"
         },
         {
           "id": "yU33i4FwQfg",
@@ -772,7 +772,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 4,
           "url": "https://www.youtube.com/watch?v=yU33i4FwQfg&list=PLfvMSgpo9BEY&index=4",
-          "thumbnail": "https://i.ytimg.com/vi/yU33i4FwQfg/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYZSBUKEEwDw==&rs=AOn4CLDt39ckml0RSIRhw3umnzBMVQwKIQ"
+          "thumbnail": "https://i.ytimg.com/vi/yU33i4FwQfg/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYZSBUKEEwD7gC9xg=&rs=AOn4CLBKXM4tQ-YWAMgMfwG7kkuYDvDa-g"
         },
         {
           "id": "CZkRwkJQAO4",
@@ -783,7 +783,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 5,
           "url": "https://www.youtube.com/watch?v=CZkRwkJQAO4&list=PLfvMSgpo9BEY&index=5",
-          "thumbnail": "https://i.ytimg.com/vi/CZkRwkJQAO4/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYNyBlKF4wDw==&rs=AOn4CLBYvn8GTXjggvck_uqQuNpdpdj1mw"
+          "thumbnail": "https://i.ytimg.com/vi/CZkRwkJQAO4/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AZ4IgAKAD4oCDAgAEAEYNyBlKF4wD7gC9xg=&rs=AOn4CLA2GLXsKt9Xd8L6VM0qPPzFl6N_pA"
         },
         {
           "id": "Twz9on4vyto",
@@ -794,7 +794,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 6,
           "url": "https://www.youtube.com/watch?v=Twz9on4vyto&list=PLfvMSgpo9BEY&index=6",
-          "thumbnail": "https://i.ytimg.com/vi/Twz9on4vyto/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AbYIgAK4CIoCDAgAEAEYZSBUKEAwDw==&rs=AOn4CLDnMCkSKIHxsbkPU60I-tCeYkGTHQ"
+          "thumbnail": "https://i.ytimg.com/vi/Twz9on4vyto/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AbYIgAK4CIoCDAgAEAEYZSBUKEAwD7gC9xg=&rs=AOn4CLC_57LA6dXWH2rLQllB0pr8tV5-QA"
         },
         {
           "id": "uEPhWa07zwk",
@@ -805,7 +805,7 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 7,
           "url": "https://www.youtube.com/watch?v=uEPhWa07zwk&list=PLfvMSgpo9BEY&index=7",
-          "thumbnail": "https://i.ytimg.com/vi/uEPhWa07zwk/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AbYIgAK4CIoCDAgAEAEYfyBcKBkwDw==&rs=AOn4CLDmT7QKNlh8aOXleU-uungZx9mA0A"
+          "thumbnail": "https://i.ytimg.com/vi/uEPhWa07zwk/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AbYIgAK4CIoCDAgAEAEYfyBcKBkwD7gC9xg=&rs=AOn4CLD3esBHDATOrk8jmFCbLDW_755lxw"
         },
         {
           "id": "uEPhWa07zwk",
@@ -816,16 +816,16 @@
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
           "playlistIndex": 8,
           "url": "https://www.youtube.com/watch?v=uEPhWa07zwk&list=PLfvMSgpo9BEY&index=8",
-          "thumbnail": "https://i.ytimg.com/vi/uEPhWa07zwk/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AbYIgAK4CIoCDAgAEAEYfyBcKBkwDw==&rs=AOn4CLDmT7QKNlh8aOXleU-uungZx9mA0A"
+          "thumbnail": "https://i.ytimg.com/vi/uEPhWa07zwk/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AbYIgAK4CIoCDAgAEAEYfyBcKBkwD7gC9xg=&rs=AOn4CLD3esBHDATOrk8jmFCbLDW_755lxw"
         }
       ],
       "sourceUrl": "https://www.youtube.com/playlist?list=PLfvMSgpo9BEY",
       "sourceStats": [
         "8 videos",
         "5 views",
-        "Updated today"
+        "Updated yesterday"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.337316+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.278102+00:00",
       "verifiedCount": 8,
       "uniqueVideoCount": 7,
       "complete": true,
@@ -925,7 +925,7 @@
         "7 views",
         "Last updated on Oct 17, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.505772+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.392165+00:00",
       "verifiedCount": 6,
       "uniqueVideoCount": 6,
       "complete": true,
@@ -1103,7 +1103,7 @@
         "10 views",
         "Last updated on Nov 27, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.591120+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.559809+00:00",
       "verifiedCount": 12,
       "uniqueVideoCount": 12,
       "complete": true,
@@ -1244,7 +1244,7 @@
         "6 views",
         "Last updated on Nov 23, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.816760+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.800176+00:00",
       "verifiedCount": 9,
       "uniqueVideoCount": 9,
       "complete": true,
@@ -1410,7 +1410,7 @@
         "No views",
         "Last updated on Nov 21, 2026"
       ],
-      "sourceFetchedAt": "2026-12-22T00:59:41.853976+00:00",
+      "sourceFetchedAt": "2026-12-22T23:32:58.761418+00:00",
       "verifiedCount": 11,
       "uniqueVideoCount": 11,
       "complete": true,
@@ -2182,7 +2182,7 @@
       "5 views",
       "Last updated on Nov 21, 2026"
     ],
-    "sourceFetchedAt": "2026-12-22T00:59:42.174957+00:00",
+    "sourceFetchedAt": "2026-12-22T23:32:59.127135+00:00",
     "verifiedCount": 68,
     "uniqueVideoCount": 52,
     "complete": true,
@@ -2939,9 +2939,9 @@
     "sourceStats": [
       "67 videos",
       "1 view",
-      "Updated today"
+      "Updated yesterday"
     ],
-    "sourceFetchedAt": "2026-12-22T00:59:42.557886+00:00",
+    "sourceFetchedAt": "2026-12-22T23:32:59.480907+00:00",
     "verifiedCount": 67,
     "uniqueVideoCount": 67,
     "complete": true,
