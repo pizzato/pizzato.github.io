@@ -19,7 +19,7 @@ layout: compress
         {% if page.app_icon %}
         <div class="app-heading">
           <img class="app-icon" src="{{ page.app_icon | relative_url }}" alt="" width="72" height="72">
-          <h1 id="{{ page.title | slugify }}" class="display-md">{{ page.title }}</h1>
+          <h1 id="{{ page.title | slugify }}" class="display-md">{{ page.full_title | default: page.title }}</h1>
         </div>
         {% else %}
         <h1 class="display-md">{{ page.title }}</h1>
