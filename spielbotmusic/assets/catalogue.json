@@ -3,8 +3,8 @@
   "channel": "Stephen Spielbot Music",
   "channelUrl": "https://www.youtube.com/@SpielbotMusic",
   "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
-  "fetchedAt": "2026-12-29T23:55:32.883427+00:00",
-  "generatedAt": "2026-12-29T23:55:34.746822+00:00",
+  "fetchedAt": "2026-12-31T00:00:21.701121+00:00",
+  "generatedAt": "2026-12-31T00:00:23.557253+00:00",
   "sourceMethod": "Public YouTube artist, released album, collection and channel uploads playlists. Source order preserved.",
   "artists": [
     {
@@ -89,7 +89,7 @@
         "No views",
         "Last updated on Dec 15, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:32.915680+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:21.808665+00:00",
       "verifiedCount": 6,
       "uniqueVideoCount": 6,
       "complete": true,
@@ -176,7 +176,7 @@
         "10 views",
         "Last updated on Dec 5, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:32.883427+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:21.701121+00:00",
       "verifiedCount": 5,
       "uniqueVideoCount": 5,
       "complete": true,
@@ -237,7 +237,7 @@
         "2 views",
         "Last updated on Nov 22, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:32.909835+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:21.738282+00:00",
       "verifiedCount": 3,
       "uniqueVideoCount": 3,
       "complete": true,
@@ -345,9 +345,9 @@
       "sourceStats": [
         "8 videos",
         "3 views",
-        "Updated today"
+        "Updated yesterday"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:32.914079+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:21.770661+00:00",
       "verifiedCount": 8,
       "uniqueVideoCount": 8,
       "complete": true,
@@ -369,7 +369,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=-e2KMSp2Irc&list=PLKN9iKS-_8T4&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/-e2KMSp2Irc/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLC22XRq_6huqAiDUDX2ySNbGZpkQQ",
+          "thumbnail": "https://i.ytimg.com/vi/-e2KMSp2Irc/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDSq9NEMPa2ZnsTVL0y3LkZhCL2Rg",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -382,7 +382,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=zI3jlRwkQFo&list=PLKN9iKS-_8T4&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/zI3jlRwkQFo/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLCov3rc8usUK4qv_e2sLo-0RwwfoA",
+          "thumbnail": "https://i.ytimg.com/vi/zI3jlRwkQFo/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCT39VHHQbD6BAKtyOoyJS0_f0_Gw",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -395,7 +395,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=9oYDl06uKNg&list=PLKN9iKS-_8T4&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/9oYDl06uKNg/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLDyGzkqrjZLTwkLY3I44zYOcdhDKA",
+          "thumbnail": "https://i.ytimg.com/vi/9oYDl06uKNg/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLB--GlS0NMgGHOAICYVqg85gs71KA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -408,7 +408,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=tVljGPPLQak&list=PLKN9iKS-_8T4&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/tVljGPPLQak/oar2.jpg?sqp=-oaymwEoCIwDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLAtAU2kp5GGT_dLCf_TEDVuHKCAqw",
+          "thumbnail": "https://i.ytimg.com/vi/tVljGPPLQak/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCBXneLkWW1EF1MJUSrjUE1G0b53A",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -421,7 +421,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=w0ci1-b9gjY&list=PLKN9iKS-_8T4&index=1",
-          "thumbnail": "https://i.ytimg.com/vi/w0ci1-b9gjY/hq720.jpg?sqp=-oaymwEcCNAFENAFSFryq4qpAw4IARUAAIhC0AEBuALzGA==&rs=AOn4CLCmtr8fVcfoQlG8QFVZN7qJm912bw",
+          "thumbnail": "https://i.ytimg.com/vi/w0ci1-b9gjY/hq720.jpg?sqp=-oaymwEYCNAFENAFSFryq4qpAwoIARUAAIhC0AEB&rs=AOn4CLAKCKMA0NGErYs0BmpvhR3bLzpBmA",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -432,9 +432,9 @@
       "sourceStats": [
         "5 videos",
         "No views",
-        "Updated 2 days ago"
+        "Updated 3 days ago"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.145366+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:21.945260+00:00",
       "verifiedCount": 5,
       "uniqueVideoCount": 5,
       "complete": true,
@@ -560,7 +560,7 @@
         "2 views",
         "Last updated on Dec 13, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.169268+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.053357+00:00",
       "verifiedCount": 8,
       "uniqueVideoCount": 8,
       "complete": true,
@@ -686,7 +686,7 @@
           "format": "short",
           "playlistIndex": 1,
           "url": "https://www.youtube.com/watch?v=iAULVVRdOW0&list=PLRLwOWi6KH2M&index=1",
-          "thumbnail": "https://i.ytimg.com/es/vi/iAULVVRdOW0/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDru8O-b_UHdUDbxDHz_3gDr-rnxA&usqp=CCE",
+          "thumbnail": "https://i.ytimg.com/vi/iAULVVRdOW0/oar2.jpg?sqp=-oaymwEkCIwDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDHDEeRb10B5GMUneTKaYx07BO3gw",
           "channel": "Stephen Spielbot Music",
           "channelId": "UCm0coTP4Ztr91F5ZyYZwXTQ",
           "channelUrl": "https://www.youtube.com/@SpielbotMusic",
@@ -751,7 +751,7 @@
         "32 views",
         "Last updated on Dec 1, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.198456+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.005357+00:00",
       "verifiedCount": 13,
       "uniqueVideoCount": 13,
       "complete": true,
@@ -861,7 +861,7 @@
         "5 views",
         "Last updated on Dec 20, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.196281+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.219256+00:00",
       "verifiedCount": 8,
       "uniqueVideoCount": 7,
       "complete": true,
@@ -961,7 +961,7 @@
         "7 views",
         "Last updated on Oct 17, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.406947+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.184323+00:00",
       "verifiedCount": 6,
       "uniqueVideoCount": 6,
       "complete": true,
@@ -1139,7 +1139,7 @@
         "10 views",
         "Last updated on Nov 27, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.449958+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.298282+00:00",
       "verifiedCount": 12,
       "uniqueVideoCount": 12,
       "complete": true,
@@ -1280,7 +1280,7 @@
         "6 views",
         "Last updated on Nov 23, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.649855+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.484003+00:00",
       "verifiedCount": 9,
       "uniqueVideoCount": 9,
       "complete": true,
@@ -1446,7 +1446,7 @@
         "No views",
         "Last updated on Nov 21, 2026"
       ],
-      "sourceFetchedAt": "2026-12-29T23:55:33.741076+00:00",
+      "sourceFetchedAt": "2026-12-31T00:00:22.574344+00:00",
       "verifiedCount": 11,
       "uniqueVideoCount": 11,
       "complete": true,
@@ -2218,7 +2218,7 @@
       "5 views",
       "Last updated on Nov 21, 2026"
     ],
-    "sourceFetchedAt": "2026-12-29T23:55:34.188177+00:00",
+    "sourceFetchedAt": "2026-12-31T00:00:22.880359+00:00",
     "verifiedCount": 68,
     "uniqueVideoCount": 52,
     "complete": true,
@@ -3019,9 +3019,9 @@
     "sourceStats": [
       "71 videos",
       "1 view",
-      "Updated today"
+      "Updated yesterday"
     ],
-    "sourceFetchedAt": "2026-12-29T23:55:34.668232+00:00",
+    "sourceFetchedAt": "2026-12-31T00:00:23.482142+00:00",
     "verifiedCount": 71,
     "uniqueVideoCount": 71,
     "complete": true,
