@@ -1,7 +1,10 @@
 ---
 layout: page
 title: VoidCreate
-description: An offline Minecraft workshop for painting models, programming items with blocks and creating playable music, recipes and add-ons.
+full_title: VoidCreate – Mod Builder and Add-On Maker for Minecraft
+description: &summary Build your own mods and add-ons for Minecraft with VoidCreate. Design a mob, paint its skin, or give a custom item a crafting recipe.
+excerpt: *summary
+social_image: apps/voidcreate/media/voidcreate-header.webp
 permalink: /apps/voidcreate/
 app_released: false
 app_icon: /voidcreate/icon.png
@@ -12,6 +15,8 @@ parent_url: /apps/
 <link rel="stylesheet" href="{{ '/apps/voidcreate/media/promo.css' | relative_url }}">
 <script defer src="{{ '/apps/voidcreate/media/promo.js' | relative_url }}"></script>
 
+Build your own mods and add-ons for Minecraft with VoidCreate. Design a mob, paint its skin, or give a custom item a crafting recipe. Export a Bedrock add-on to try in your world. For Java Edition, export resource and data packs or a Fabric mod project to build on your computer.
+
 <figure class="app-workshop-shot voidcreate-header">
   <video id="voidcreate-header" controls playsinline muted loop preload="none" width="1470" height="630" poster="{{ '/apps/voidcreate/media/voidcreate-header.webp' | relative_url }}" aria-label="VoidCreate workshop preview" aria-describedby="voidcreate-header-description">
     <source src="{{ '/apps/voidcreate/media/voidcreate-header.mp4' | relative_url }}" type="video/mp4">
@@ -20,7 +25,7 @@ parent_url: /apps/
   <figcaption id="voidcreate-header-description">Build your first mod, paint your own dragon and compose a theme song.</figcaption>
 </figure>
 
-Paint a block face by face, give an item a behaviour, or turn a recording into a music disc. VoidCreate is an offline workshop for making things to try in Minecraft. The editor saves your work on your device and runs without an account, ads, analytics or tracking.
+The workshop works offline, saves your project on your device and runs without an account, ads, analytics or tracking.
 
 VoidCreate is an independent tool by Luiz Pizzato. It is not an official Minecraft product or approved by or associated with Mojang or Microsoft.
 
